@@ -1,8 +1,8 @@
 # Enhanced Autopilot
 
-**[Download 3.0.0 · Скачать · 下载](https://github.com/Feralwish/Enchanced-Autopilot/blob/316124cf787909fdadac29dc918505ca23ba0493/EnhancedAutopilot-3.0.0.zip?raw=1)** · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3821418215)
+**[Download 3.0.0 · Скачать · 下载](https://github.com/Feralwish/Enchanced-Autopilot/releases/download/v3.0.0/EnhancedAutopilot-3.0.0.zip)** · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3821418215)
 
-[Changelog](CHANGELOG.md) · [Build from source](docs/BUILD.md) · [API v1 (RU)](docs/API.ru.md) · [License](LICENSE)
+[Releases](https://github.com/Feralwish/Enchanced-Autopilot/releases) · [Changelog](CHANGELOG.md) · [Build from source](docs/BUILD.md) · [API v1 (RU)](docs/API.ru.md) · [License](LICENSE)
 
 Barotrauma 1.15.41.0
 
