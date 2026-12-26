@@ -1,0 +1,40 @@
+name: Publish Enhanced Autopilot 3.0.0
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-3.0.0.yml']
+
+permissions: {}
+
+jobs:
+  publish:
+    if: github.repository_id == '1496532730' && github.event.before == 'ff4e3f164c898927f1b5d33449a670c8232794f8'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Verify the distribution, publish and check the download
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          file=EnhancedAutopilot-3.0.0.zip
+          source=ff4e3f164c898927f1b5d33449a670c8232794f8
+          checksum=00e60376dc84e23467cb7918713fc5a8b066ca41177d2861999139c0957e18bc
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/$file?ref=316124cf787909fdadac29dc918505ca23ba0493" > "$file"
+          printf '%s  %s\n' "$checksum" "$file" | sha256sum --check -
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/CHANGELOG.md?ref=$source" > changelog.md
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/README.md?ref=$source" > readme.md
+          {
+            echo "## Установка · Installation · 安装"
+            echo
+            sed -n '/^## Русский$/,/^## Developers$/{ /^## Developers$/!p; }' readme.md
+            printf '\nSHA-256 · %s\n\n`%s`\n\n' "$file" "$checksum"
+            cat changelog.md
+          } > notes.md
+          gh release create v3.0.0 "$file" --target "$source" --title 'Enhanced Autopilot 3.0.0' --notes-file notes.md
+          gh release download v3.0.0 --pattern "$file" --dir verify
+          cmp -- "$file" "verify/$file"
