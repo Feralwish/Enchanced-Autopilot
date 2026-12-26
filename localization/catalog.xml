@@ -1,0 +1,886 @@
+<?xml version='1.0' encoding='utf-8'?>
+<localization fallback="en">
+  <language id="ru" game="russian" font="mono" />
+  <language id="en" game="english" font="mono" />
+  <language id="zh" game="simplified chinese" font="general" />
+  <message id="GroupControl"></message>
+  <message id="GroupOther"></message>
+  <message id="WindowName"></message>
+  <message id="AnalysisUnderRevision"></message>
+  <message id="CollapseWindow"></message>
+  <message id="ExpandWindow"></message>
+  <message id="Home">
+    </message>
+  <message id="BootHeading"></message>
+  <message id="BootLoading"></message>
+  <message id="BootLimited"></message>
+  <message id="BootFault"></message>
+  <message id="RouteStops"></message>
+  <message id="VisitStop"></message>
+  <message id="NextStop"></message>
+  <message id="SelectStops"></message>
+  <message id="ClearStops"></message>
+  <message id="SetCourse"></message>
+  <message id="PointCurrent"></message>
+  <message id="PointNew"></message>
+  <message id="PointOutpost"></message>
+  <message id="PointExit"></message>
+  <message id="PointBeacon"><alias>МАЯК</alias></message>
+  <message id="DirectOutpost"></message>
+  <message id="DirectExit"></message>
+  <message id="Finish"></message>
+  <message id="FinishOutpost"></message>
+  <message id="FinishExit"></message>
+  <message id="Discovery"></message>
+  <message id="DiscoveryAsk"></message>
+  <message id="DiscoveryAdd"></message>
+  <message id="DiscoveryIgnore"></message>
+  <message id="PointAdd"></message>
+  <message id="PointSkip"></message>
+  <message id="Eta"></message>
+  <message id="LegDistance"></message>
+  <message id="LegUnit"></message>
+  <message id="HelmManeuver"></message>
+  <message id="MovingAhead"></message>
+  <message id="MovingSlow"></message>
+  <message id="MovingAbove"></message>
+  <message id="MovingBelow"></message>
+  <message id="MovingBrake"></message>
+  <message id="Tips"></message>
+  <message id="TipMode"></message>
+  <message id="TipDestination"></message>
+  <message id="TipSpeed"></message>
+  <message id="TipRoute"></message>
+  <message id="TipVisit"></message>
+  <message id="NoStops"></message>
+  <message id="TipDock"></message>
+  <message id="TipSpeedEstimate"></message>
+  <message id="BootSuccess"></message>
+  <message id="BootCore"></message>
+  <message id="BootVessel"></message>
+  <message id="BootEnvironment"></message>
+  <message id="BootOperations"></message>
+  <message id="BootDocking"></message>
+  <message id="BootRouting"></message>
+  <message id="BootManeuver"></message>
+  <message id="BootMotion"></message>
+  <message id="BootControl"></message>
+  <message id="BootNetwork"></message>
+  <message id="BootInterface"></message>
+  <message id="BootStorage"></message>
+  <message id="BootStart">
+    </message>
+  <message id="BootStage0">
+    </message>
+  <message id="BootStage1">
+    </message>
+  <message id="BootStage2">
+    </message>
+  <message id="BootStage3">
+    </message>
+  <message id="System">
+    </message>
+  <message id="Audio">
+    </message>
+  <message id="InterfaceSettings"></message>
+  <message id="AudioOn">
+    </message>
+  <message id="AudioOff">
+    </message>
+  <message id="AudioVolume">
+    </message>
+  <message id="VolumeInvalid">
+    </message>
+  <message id="DepartureTimer">
+    </message>
+  <message id="TacticalColorUnsupported"></message>
+  <message id="Color">
+    </message>
+  <message id="Autopilot">
+    </message>
+  <message id="Navigation">
+    </message>
+  <message id="EmergencyNavigation"></message>
+  <message id="DescentResponse"></message>
+  <message id="DescentEarly"></message>
+  <message id="DescentOnLoss"></message>
+  <message id="LandingPolicy"></message>
+  <message id="LandingAdaptive"></message>
+  <message id="LandingLevelOnly"></message>
+  <message id="LandingBrake"></message>
+  <message id="DescentResumeHint"></message>
+  <message id="DescentUnsupported"></message>
+  <message id="Operations">
+    </message>
+  <message id="Order">
+    </message>
+  <message id="Resumption">
+    </message>
+  <message id="Failure">
+    </message>
+  <message id="Approach">
+    </message>
+  <message id="MissionIce"></message>
+  <message id="MissionIceClear"></message>
+  <message id="MissionIceApproach"></message>
+  <message id="MissionIceSilent"></message>
+  <message id="MissionIceUnsupported"></message>
+  <message id="MissionDocking"></message>
+  <message id="DockWhenPossible"></message>
+  <message id="ApproachOnly"></message>
+  <message id="ActiveProtocol">
+    </message>
+  <message id="Silent">
+    </message>
+  <message id="Cruise">
+    </message>
+  <message id="Full">
+    </message>
+  <message id="Nearest">
+    </message>
+  <message id="Manual">
+    </message>
+  <message id="Confirmation">
+    </message>
+  <message id="Automatic">
+    </message>
+  <message id="Wait">
+    </message>
+  <message id="Skip">
+    </message>
+  <message id="Minimum">
+    </message>
+  <message id="KeepDistance">
+    </message>
+  <message id="Delay">
+    </message>
+  <message id="Cancel">
+    </message>
+  <message id="Confirm">
+    </message>
+  <message id="LeaveCrew"></message>
+  <message id="LeaveCrewWarning"></message>
+  <message id="CrewChanged"></message>
+  <message id="PassageEmergency"></message>
+  <message id="PassageReconnect"><alias>АВАРИЙНОЕ УДЕРЖАНИЕ. ВЫБЕРИТЕ МАРШРУТ ДЛЯ СТАБИЛИЗАЦИИ</alias></message>
+  <message id="PassageTrial"></message>
+  <message id="PassageGround"></message>
+  <message id="PassageCrew"></message>
+  <message id="CrewWaitingPlain"><alias>ОЖИДАНИЕ ВОЗВРАЩЕНИЯ ЭКИПАЖА</alias></message>
+  <message id="CrewWaiting">
+    </message>
+  <message id="DepartureCountdown">
+    </message>
+  <message id="CrewWaitingReason">
+    </message>
+  <message id="DepartureCountdownReason">
+    </message>
+  <message id="DelayInvalid">
+    </message>
+  <message id="Pending">
+    </message>
+  <message id="Unavailable">
+    </message>
+  <message id="SilentWarning">
+    </message>
+  <message id="SilentBody">
+    </message>
+  <message id="TerminalTitle">
+    </message>
+  <message id="Config">
+    </message>
+  <message id="MissionRegister">
+    </message>
+  <message id="Return">
+    </message>
+  <message id="Write">
+    </message>
+  <message id="ControlMode">
+    </message>
+  <message id="SelectMode">
+    </message>
+  <message id="FollowOutpost">
+    <alias>БЕЗОСТАНОВОЧНЫЙ ПЕРЕХОД</alias>
+  </message>
+  <message id="FollowMission">
+    <alias>СЛЕДОВАНИЕ К РАЙОНУ ВЫПОЛНЕНИЯ ЗАДАНИЯ</alias>
+  </message>
+  <message id="ReturnToCarrier">
+    <alias>ВОЗВРАТ И СТЫКОВКА С НОСИТЕЛЕМ</alias>
+  </message>
+  <message id="PositionHold">
+    </message>
+  <message id="Destination">
+    </message>
+  <message id="RouteEnd">
+    </message>
+  <message id="SystemState">
+    </message>
+  <message id="AwaitCommand">
+    </message>
+  <message id="RouteState">
+    </message>
+  <message id="Paused">
+    </message>
+  <message id="CurrentColor">
+    </message>
+  <message id="NewColorPrompt">
+    </message>
+  <message id="ColorSaved">
+    </message>
+  <message id="ColorInvalid">
+    </message>
+  <message id="NoMissions">
+    </message>
+  <message id="HazardClass">
+    </message>
+  <message id="InProgress">
+    </message>
+  <message id="NextMissionTarget"><alias>СЛЕДУЮЩАЯ ЦЕЛЬ</alias></message>
+  <message id="Continue">
+    </message>
+  <message id="AllowIceFire">
+    </message>
+  <message id="ApproachAttempt">
+    </message>
+  <message id="DirectPrefix">
+    </message>
+  <message id="DirectFallback">
+    </message>
+  <message id="MissionFollow">
+    </message>
+  <message id="Depart">
+    </message>
+  <message id="MissionSelectionRejected"></message>
+  <message id="RouteLimit"></message>
+  <message id="RouteLegacy"></message>
+  <message id="RouteLegacyLimit"></message>
+  <message id="DockUnavailable"></message>
+  <message id="DockMissionLock"></message>
+  <message id="DockNoPort"></message>
+  <message id="DockWrongVessel"></message>
+  <message id="DockOutOfRange"></message>
+  <message id="DockAmbiguous"></message>
+  <message id="Ports"></message>
+  <message id="DockNotConfirmed"></message>
+  <message id="DockCooldown"></message>
+  <message id="Control.CalibrationRetry"><alias>АНАЛИЗ НЕ УДАЛСЯ. ВКЛЮЧИТЕ УДЕРЖАНИЕ ПОЗИЦИИ И СНОВА ВЫБЕРИТЕ МАРШРУТ</alias></message>
+  <message id="Control.CalibrationSettling"><alias>АВТОАНАЛИЗ ПРИОСТАНОВЛЕН. СТАБИЛИЗИРУЙТЕ ЛОДКУ И ПРОВЕРЬТЕ СИГНАЛЫ УПРАВЛЕНИЯ</alias></message>
+  <message id="Dock">
+    </message>
+  <message id="Status.Resuming.Route">
+    <alias>ПРОДОЛЖЕНИЕ МАРШРУТА</alias>
+  </message>
+  <message id="Status.Temporary.Defense.Silent.Running.Suspended">
+    <alias>ВРЕМЕННАЯ ОБОРОНА: ТИХИЙ ХОД ПРИОСТАНОВЛЕН</alias>
+  </message>
+  <message id="Status.Silent.Running">
+    <alias>ТИХИЙ ХОД</alias>
+  </message>
+  <message id="Status.Cruise.Speed">
+    <alias>КРЕЙСЕРСКИЙ ХОД</alias>
+  </message>
+  <message id="Status.Full.Speed">
+    <alias>ПОЛНЫЙ ХОД</alias>
+  </message>
+  <message id="Status.Holding.Select.A.Mission">
+    <alias>УДЕРЖАНИЕ: ВЫБЕРИТЕ ЗАДАНИЕ</alias>
+  </message>
+  <message id="Status.No.Mission.Selected">
+    <alias>ЗАДАНИЕ НЕ ВЫБРАНО</alias>
+  </message>
+  <message id="Status.Manual.Mission.Selection.Select.A.Target.In.The.Mission.Register">
+    <alias>РУЧНОЙ ВЫБОР ЗАДАНИЯ. ВЫБЕРИТЕ ЦЕЛЬ В ПЕРЕЧНЕ ЗАДАНИЙ.</alias>
+  </message>
+  <message id="Status.Failed.Mission.Skipped">
+    <alias>ПРОВАЛЕННОЕ ЗАДАНИЕ ПРОПУЩЕНО</alias>
+  </message>
+  <message id="Status.End.Of.Route">
+    <alias>КОНЦУ МАРШРУТА</alias>
+  </message>
+  <message id="Status.Position.Hold">
+    <alias>УДЕРЖАНИЕ ПОЗИЦИИ</alias>
+  </message>
+  <message id="Status.Manual.Control">
+    <alias>РУЧНОЕ УПРАВЛЕНИЕ</alias>
+  </message>
+  <message id="Status.Automatic.Navigation.To.Mission.Signal">
+    <alias>АВТОМАТИЧЕСКОЕ СЛЕДОВАНИЕ К СИГНАЛУ ЗАДАНИЯ</alias>
+  </message>
+  <message id="Status.Preparing.Route">
+    <alias>ПОДГОТОВКА МАРШРУТА</alias>
+  </message>
+  <message id="Status.Docking.Complete">
+    <alias>СТЫКОВКА ВЫПОЛНЕНА</alias>
+  </message>
+  <message id="Status.Aligning.Docking.Ports">
+    <alias>ВЫРАВНИВАНИЕ СТЫКОВОЧНЫХ ПОРТОВ</alias>
+  </message>
+  <message id="Status.Carrier.Transit">
+    <alias>ОБХОД КОРПУСА НОСИТЕЛЯ</alias>
+  </message>
+  <message id="Status.Carrier.WaitingForPort">
+    <alias>ОЖИДАНИЕ СВОБОДНОГО ПОРТА НОСИТЕЛЯ</alias>
+  </message>
+  <message id="Status.Carrier.NoCompatiblePort">
+    <alias>НЕТ СОВМЕСТИМОГО ПОРТА НОСИТЕЛЯ</alias>
+  </message>
+  <message id="Status.Carrier.LinkLost">
+    <alias>ПОТЕРЯНА СВЯЗЬ С НОСИТЕЛЕМ</alias>
+  </message>
+  <message id="Status.Carrier.WaitingForSlowdown">
+    <alias>ОЖИДАНИЕ СНИЖЕНИЯ СКОРОСТИ НОСИТЕЛЯ</alias>
+  </message>
+  <message id="Status.Carrier.UndockFirst">
+    <alias>СНАЧАЛА ОТСТЫКУЙТЕСЬ</alias>
+  </message>
+  <message id="Status.Following.Route">
+    <alias>СЛЕДОВАНИЕ ПО МАРШРУТУ</alias>
+  </message>
+  <message id="Status.Awaiting.Command">
+    <alias>ОЖИДАНИЕ КОМАНДЫ</alias>
+  </message>
+  <message id="Status.All.Stops.Complete.Proceeding.To.Outpost">
+    <alias>ВСЕ ОСТАНОВКИ ПРОЙДЕНЫ / СЛЕДОВАНИЕ К АВАНПОСТУ</alias>
+  </message>
+  <message id="Status.Direct.Route">
+    <alias>ПРЯМОЙ МАРШРУТ</alias>
+  </message>
+  <message id="Status.Navigation.Terminal.Has.No.Power">
+    <alias>НЕТ ПИТАНИЯ НАВИГАЦИОННОГО ТЕРМИНАЛА</alias>
+  </message>
+  <message id="Status.Terminal.Controls.Locked">
+    <alias>УПРАВЛЕНИЕ ТЕРМИНАЛОМ ЗАБЛОКИРОВАНО</alias>
+  </message>
+  <message id="Status.Awaiting.Operator.Confirmation">
+    <alias>ОЖИДАНИЕ ПОДТВЕРЖДЕНИЯ ОПЕРАТОРА</alias>
+  </message>
+  <message id="Status.Suspended">
+    <alias>МИССИОННЫЙ МАРШРУТ ПРИОСТАНОВЛЕН</alias>
+    <alias>АВТОМАТИЧЕСКИЙ МАРШРУТ ПРИОСТАНОВЛЕН</alias>
+  </message>
+  <message id="Status.Holding.No.Safe.Route">
+    <alias>УДЕРЖАНИЕ: НЕТ БЕЗОПАСНОГО МАРШРУТА</alias>
+  </message>
+  <message id="Status.Holding.Operator.Input.Required">
+    <alias>УДЕРЖАНИЕ: ТРЕБУЕТСЯ ВВОД ОПЕРАТОРА</alias>
+  </message>
+  <message id="Status.Holding.At.Mission.Signal">
+    <alias>УДЕРЖАНИЕ У СИГНАЛА ЗАДАНИЯ</alias>
+  </message>
+  <message id="Status.Combat.Maneuver">
+    <alias>БОЕВОЙ МАНЁВР</alias>
+  </message>
+  <message id="Status.Proceeding.To.Signal">
+    <alias>СЛЕДОВАНИЕ К СИГНАЛУ</alias>
+  </message>
+  <message id="Status.Braking.For.Obstacle">
+    <alias>ТОРМОЖЕНИЕ ПЕРЕД ПРЕПЯТСТВИЕМ</alias>
+  </message>
+  <message id="Status.Synchronizing">
+    <alias>СИНХРОНИЗАЦИЯ</alias>
+  </message>
+  <message id="Status.Connection.Unstable"><alias>СВЯЗЬ НЕУСТОЙЧИВА</alias></message>
+  <message id="Status.Connection.NoReply"><alias>НЕТ ОТВЕТА БАСУ ОТ СЕРВЕРА</alias></message>
+  <message id="Status.Connection.CheckServer"></message>
+  <message id="Status.Connection.Reselect"></message>
+  <message id="Status.Awaiting.Server.Data">
+    <alias>ОЖИДАНИЕ ДАННЫХ СЕРВЕРА</alias>
+  </message>
+  <message id="Status.Awaiting.Navigation.Data">
+    <alias>ОЖИДАНИЕ НАВИГАЦИОННЫХ ДАННЫХ</alias>
+  </message>
+  <message id="Status.Confirmed">
+    <alias>ПОДТВЕРЖДЕНО</alias>
+  </message>
+  <message id="Status.Mission.Failed">
+    <alias>ЗАДАНИЕ ПРОВАЛЕНО</alias>
+  </message>
+  <message id="Status.Awaiting.Confirmation">
+    <alias>ОЖИДАНИЕ ПОДТВЕРЖДЕНИЯ</alias>
+  </message>
+  <message id="Status.Delivery.To.Destination">
+    <alias>ДОСТАВКА ДО ПУНКТА НАЗНАЧЕНИЯ</alias>
+  </message>
+  <message id="Status.In.Progress">
+    <alias>ВЫПОЛНЯЕТСЯ</alias>
+  </message>
+  <message id="Status.Operator.Required">
+    <alias>ТРЕБУЕТСЯ ОПЕРАТОР</alias>
+  </message>
+  <message id="Status.Mission.Failed.Awaiting.Operator.Decision">
+    <alias>ЗАДАНИЕ ПРОВАЛЕНО. ОЖИДАНИЕ РЕШЕНИЯ ОПЕРАТОРА.</alias>
+  </message>
+  <message id="Status.Mission.Conditions.Met.Recover.Crew.And.Confirm.To.Proceed">
+    <alias>УСЛОВИЯ ЗАДАНИЯ ВЫПОЛНЕНЫ. ВЕРНИТЕ ЭКИПАЖ И ПОДТВЕРДИТЕ ПРОДОЛЖЕНИЕ.</alias>
+  </message>
+  <message id="Status.Proceeding.To.Delivery.Point.Completion.Is.Confirmed.By.The.Game.On.Transition">
+    <alias>СЛЕДОВАНИЕ В ПУНКТ ДОСТАВКИ. ЗАВЕРШЕНИЕ ПОДТВЕРЖДАЕТСЯ ИГРОЙ ПРИ ПЕРЕХОДЕ.</alias>
+  </message>
+  <message id="Status.Automatic.Approach.Unavailable.Awaiting.Operator.Commands">
+    <alias>АВТОМАТИЧЕСКИЙ ПОДХОД К ЦЕЛИ НЕДОСТУПЕН. ОЖИДАНИЕ КОМАНД ОПЕРАТОРА.</alias>
+  </message>
+  <message id="Status.Target.Signal.Unavailable.Holding.Position.Until.Mission.Data.Is.Updated">
+    <alias>СИГНАЛ ЦЕЛИ НЕДОСТУПЕН. УДЕРЖАНИЕ ПОЗИЦИИ ДО УТОЧНЕНИЯ ЗАДАНИЯ.</alias>
+  </message>
+  <message id="Status.Tracking.Combat.Target.Signal">
+    <alias>СОПРОВОЖДЕНИЕ СИГНАЛА БОЕВОЙ ЦЕЛИ.</alias>
+  </message>
+  <message id="Status.Approaching.Mission.Site.Crew.Action.Required">
+    <alias>ПОДХОД К МЕСТУ ВЫПОЛНЕНИЯ ЗАДАНИЯ. ТРЕБУЕТСЯ РАБОТА ЭКИПАЖА.</alias>
+  </message>
+  <message id="Navigation.Calculating">
+    <alias>РАСЧЁТ</alias>
+  </message>
+  <message id="Navigation.Plotted">
+    <alias>ПРОЛОЖЕН</alias>
+  </message>
+  <message id="Navigation.Recalculating">
+    <alias>ПЕРЕРАСЧЁТ</alias>
+  </message>
+  <message id="Navigation.Searching.Detour">
+    <alias>ПОИСК ОБХОДА</alias>
+  </message>
+  <message id="Navigation.No.Passage.Found">
+    <alias>ПРОХОД НЕ НАЙДЕН</alias>
+  </message>
+  <message id="Navigation.Approaching.Docking.Port">
+    <alias>ПОДХОД К СТЫКОВОЧНОМУ ПОРТУ</alias>
+  </message>
+  <message id="Navigation.Final.Point.Reached">
+    <alias>КОНЕЧНАЯ ТОЧКА ДОСТИГНУТА</alias>
+  </message>
+  <message id="Navigation.Not.Set">
+    <alias>НЕ ЗАДАН</alias>
+  </message>
+  <message id="Navigation.Searching.Approach.Point">
+    <alias>ПОИСК ТОЧКИ СБЛИЖЕНИЯ</alias>
+  </message>
+  <message id="Navigation.Failed">
+    <alias>НЕУДАЧА</alias>
+  </message>
+  <message id="Navigation.Expanding.Search.Sector">
+    <alias>РАСШИРЕНИЕ СЕКТОРА ПОИСКА</alias>
+  </message>
+  <message id="Navigation.Positioning.By.Airlock.Exit">
+    <alias>ПОДБОР ПОЗИЦИИ ПО ВЫХОДУ ШЛЮЗА</alias>
+  </message>
+  <message id="Navigation.Stopping.Point.Determined">
+    <alias>ТОЧКА ОСТАНОВКИ ОПРЕДЕЛЕНА</alias>
+  </message>
+  <message id="Navigation.Approaching.Mission.Object">
+    <alias>СБЛИЖЕНИЕ С ОБЪЕКТОМ ЗАДАНИЯ</alias>
+  </message>
+  <message id="Navigation.Holding">
+    <alias>УДЕРЖАНИЕ</alias>
+  </message>
+  <message id="Navigation.Awaiting.Crew.Action">
+    <alias>ОЖИДАЕТСЯ РАБОТА ЭКИПАЖА</alias>
+  </message>
+  <message id="Navigation.IcePassage">
+    <alias>ЛЁД НА ПУТИ</alias>
+  </message>
+  <message id="Navigation.IceApproach">
+    <alias>ПОМЕХА — ЛЁД НА ПОДХОДЕ К ЦЕЛИ</alias>
+  </message>
+  <message id="Navigation.IceSwim">
+    <alias>ПОМЕХА — ЛЁД НА ПУТИ ВОДОЛАЗА</alias>
+  </message>
+  <message id="Navigation.WreckHold">
+    <alias>УДЕРЖАНИЕ У ОБЛОМКОВ. ДАЛЬНЕЙШЕЕ СБЛИЖЕНИЕ ТОЛЬКО ВРУЧНУЮ</alias>
+  </message>
+  <message id="Navigation.Awaiting.Docking">
+    <alias>ОЖИДАНИЕ СТЫКОВКИ</alias>
+  </message>
+  <message id="Navigation.Operator.Input.Required">
+    <alias>ТРЕБУЕТСЯ ВВОД ОПЕРАТОРА</alias>
+  </message>
+  <message id="Navigation.Approach.Impossible">
+    <alias>СБЛИЖЕНИЕ НЕВОЗМОЖНО</alias>
+  </message>
+  <message id="Navigation.Obstacle.Ice">
+    <alias>ПРЕПЯТСТВИЕ: ЛЁД</alias>
+  </message>
+  <message id="Navigation.Awaiting.Fire.Authorization">
+    <alias>ОЖИДАНИЕ РАЗРЕШЕНИЯ ОГНЯ</alias>
+  </message>
+  <message id="Navigation.Select.A.Mission">
+    <alias>ВЫБЕРИТЕ ЗАДАНИЕ</alias>
+  </message>
+  <message id="Navigation.No.Safe.Route">
+    <alias>НЕТ БЕЗОПАСНОГО МАРШРУТА</alias>
+  </message>
+  <message id="Navigation.Awaiting.Command">
+    </message>
+  <message id="Navigation.Awaiting.Operator.Confirmation">
+    </message>
+  <message id="Navigation.Destination.Reached">
+    <alias>ПУНКТ НАЗНАЧЕНИЯ ДОСТИГНУТ</alias>
+  </message>
+  <message id="Navigation.Terminal.Has.No.Power">
+    <alias>НЕТ ПИТАНИЯ ТЕРМИНАЛА</alias>
+  </message>
+  <message id="Navigation.Controls.Locked">
+    <alias>УПРАВЛЕНИЕ ЗАБЛОКИРОВАНО</alias>
+  </message>
+  <message id="Navigation.Threat.Detected">
+    <alias>УГРОЗА ОБНАРУЖЕНА</alias>
+  </message>
+  <message id="Navigation.Braking">
+    <alias>ТОРМОЖЕНИЕ</alias>
+  </message>
+  <message id="Navigation.Obstacle.On.Course">
+    <alias>ПРЕПЯТСТВИЕ НА КУРСЕ</alias>
+  </message>
+  <message id="Navigation.Proceeding.To.Mission.Signal">
+    <alias>СЛЕДОВАНИЕ К СИГНАЛУ ЗАДАНИЯ</alias>
+  </message>
+  <message id="Navigation.Aligning.Docking.Ports">
+    <alias>СОВМЕЩЕНИЕ СТЫКОВОЧНЫХ ПОРТОВ</alias>
+  </message>
+  <message id="Navigation.Bypassing.Outpost.Hull">
+    <alias>ОБХОД КОРПУСА АВАНПОСТА</alias>
+  </message>
+  <message id="Navigation.No.Passage.To.Port.Found">
+    <alias>ПРОХОД К ПОРТУ НЕ НАЙДЕН</alias>
+  </message>
+  <message id="Navigation.Departure">
+    <alias>ОТПЛЫТИЕ</alias>
+  </message>
+  <message id="Navigation.Waiting">
+    <alias>ОЖИДАНИЕ</alias>
+  </message>
+  <message id="Navigation.Insufficient.Navigation.Data">
+    <alias>НЕДОСТАТОЧНО НАВИГАЦИОННЫХ ДАННЫХ</alias>
+  </message>
+  <message id="Navigation.Maneuver">
+    <alias>МАНЁВР</alias>
+  </message>
+  <message id="Navigation.Bypassing.Moving.Ice">
+    <alias>ОБХОД ПОДВИЖНОГО ЛЬДА</alias>
+  </message>
+  <message id="Navigation.Waiting.For.Ice.To.Clear">
+    <alias>ОЖИДАНИЕ БЕЗОПАСНОГО ПРОХОДА ЛЬДА</alias>
+  </message>
+  <message id="Navigation.Dangerous.Ice.Proximity">
+    <alias>ОПАСНОЕ СБЛИЖЕНИЕ СО ЛЬДОМ</alias>
+  </message>
+  <message id="Navigation.Ice.Fire.Authorization.Required">
+    <alias>ТРЕБУЕТСЯ РАЗРЕШЕНИЕ НА ОГОНЬ ПО ЛЬДУ</alias>
+  </message>
+  <message id="Navigation.Destroying.Authorized.Ice.Block">
+    <alias>УНИЧТОЖЕНИЕ РАЗРЕШЁННОЙ ЛЕДЯНОЙ ГЛЫБЫ</alias>
+  </message>
+  <message id="Navigation.Ice.Clearance.Authorized">
+    <alias>РАЗРЕШЕНА РАСЧИСТКА ЛЬДА</alias>
+  </message>
+  <message id="Navigation.Ice.Conditions.Require.Operator.Control">
+    <alias>ЛЕДОВАЯ ОБСТАНОВКА ТРЕБУЕТ УПРАВЛЕНИЯ ОПЕРАТОРА</alias>
+  </message>
+  <message id="Status.WithReason">
+    </message>
+  <message id="Navigation.EmergencyStop">
+    <alias>АВАРИЙНАЯ ОСТАНОВКА</alias>
+  </message>
+  <message id="Navigation.DescentWarning">
+    <alias>ОПАСНОЕ ПОГРУЖЕНИЕ. СТАБИЛИЗАЦИЯ</alias>
+  </message>
+  <message id="Navigation.EmergencyHold">
+    <alias>ПРИОСТАНОВЛЕН (АВАРИЙНОЕ УДЕРЖАНИЕ)</alias>
+  </message>
+  <message id="Navigation.UncontrolledDescent">
+    <alias>НЕУПРАВЛЯЕМОЕ ПОГРУЖЕНИЕ</alias>
+  </message>
+  <message id="Navigation.Stabilizing">
+    <alias>СТАБИЛИЗАЦИЯ</alias>
+  </message>
+  <message id="Navigation.Grounded">
+    <alias>ЛОДКА НА ГРУНТЕ</alias>
+  </message>
+  <message id="Navigation.ControlRestored">
+    <alias>УПРАВЛЯЕМОСТЬ ВОССТАНОВЛЕНА. ОЖИДАНИЕ КОМАНДЫ</alias>
+  </message>
+  <message id="DirectDestination">
+    </message>
+  <message id="Control.NoEngine">
+    <alias>НЕ РАСПОЗНАНО УПРАВЛЕНИЕ ДВИГАТЕЛЕМ</alias>
+  </message>
+  <message id="Control.EnginePower">
+    <alias>НЕТ ПИТАНИЯ ДВИГАТЕЛЯ</alias>
+    <alias>НЕДОСТАТОЧНО ПИТАНИЯ ДВИГАТЕЛЯ</alias>
+  </message>
+  <message id="Control.EngineUnavailable">
+    <alias>ДВИГАТЕЛЬ НЕДОСТУПЕН</alias>
+  </message>
+  <message id="Control.NoBallast">
+    <alias>НЕ РАСПОЗНАНО УПРАВЛЕНИЕ БАЛЛАСТАМИ</alias>
+  </message>
+  <message id="Control.PumpPower">
+    <alias>НЕТ ПИТАНИЯ БАЛЛАСТНЫХ НАСОСОВ</alias>
+    <alias>НЕДОСТАТОЧНО ПИТАНИЯ БАЛЛАСТНЫХ НАСОСОВ</alias>
+  </message>
+  <message id="Control.EngineAndBallastPower">
+    <alias>НЕДОСТАТОЧНО ПИТАНИЯ ДВИГАТЕЛЯ И БАЛЛАСТНЫХ НАСОСОВ</alias>
+  </message>
+  <message id="Control.CheckingPower">
+    <alias>ПРОВЕРКА ПИТАНИЯ СИСТЕМ ДВИЖЕНИЯ</alias>
+  </message>
+  <message id="Control.WaitingForPowerCheck">
+    <alias>ОЖИДАНИЕ БЕЗОПАСНОЙ ПРОВЕРКИ ПИТАНИЯ</alias>
+  </message>
+  <message id="Control.DepthUnavailable">
+    <alias>НЕДОСТАТОЧНО УПРАВЛЯЕМОЙ ПЛАВУЧЕСТИ</alias>
+  </message>
+  <message id="Control.PumpsUnavailable">
+    <alias>БАЛЛАСТНЫЕ НАСОСЫ НЕДОСТУПНЫ</alias>
+  </message>
+  <message id="Control.ModelUnavailable">
+    <alias>МОДЕЛЬ ДВИЖЕНИЯ НЕДОСТУПНА</alias>
+  </message>
+  <message id="Control.AnalysisLimit">
+    <alias>ПРЕВЫШЕН ПРЕДЕЛ АНАЛИЗА СХЕМЫ</alias>
+  </message>
+  <message id="Control.RelayClosed">
+    <alias>ЦЕПЬ УПРАВЛЕНИЯ ПЕРЕКРЫТА РЕЛЕ</alias>
+  </message>
+  <message id="Control.WifiUnavailable">
+    <alias>НЕТ СВЯЗИ С ПРИЁМНИКОМ WI-FI</alias>
+  </message>
+  <message id="Control.Unsupported">
+    <alias>НЕПОДДЕРЖИВАЕМАЯ СХЕМА УПРАВЛЕНИЯ</alias>
+  </message>
+  <message id="Control.CalibrationRequired">
+    <alias>ТРЕБУЕТСЯ КАЛИБРОВКА СИСТЕМЫ УПРАВЛЕНИЯ</alias>
+  </message>
+  <message id="QuietOutput" />
+  <message id="Status.Obstacle.Bypass">
+    <alias>ОБХОД ПРЕПЯТСТВИЯ</alias>
+  </message>
+  <message id="Status.No.Obstacle.Bypass">
+    <alias>ОБХОД ПРЕПЯТСТВИЯ НЕ НАЙДЕН</alias>
+  </message>
+  <message id="RoutePlanning">
+    <alias>РАСЧЁТ МАРШРУТА</alias>
+  </message>
+  <message id="RouteCapture" />
+  <message id="RouteSearch" />
+  <message id="RouteValidate" />
+  <message id="RouteSmooth" />
+  <message id="RouteReady" />
+  <message id="RouteFailed" />
+  <message id="RouteFallback" />
+  <message id="RouteClearance" />
+  <message id="RouteCave" />
+  <message id="RouteRuin" />
+  <message id="RouteLargeContact" />
+  <message id="RouteBrake" />
+  <message id="IncompatibleComponent" />
+  <message id="RouteGeometry" />
+  <message id="Docking" />
+  <message id="DockManual" />
+  <message id="DockDelayed" />
+  <message id="DockImmediate" />
+  <message id="DockDelay" />
+  <message id="DockingCountdown" />
+  <message id="Sonar.Required"><alias>ОЖИДАНИЕ (ТРЕБУЕТСЯ АКТИВНЫЙ СОНАР)</alias></message>
+  <message id="Sonar.Missing"><alias>ОЖИДАНИЕ (СОНАР НЕ ПОДКЛЮЧЁН)</alias></message>
+  <message id="Sonar.Disabled"><alias>ОЖИДАНИЕ (СОНАР НЕИСПРАВЕН ИЛИ ОТКЛЮЧЁН)</alias></message>
+  <message id="Sonar.NoPower"><alias>ОЖИДАНИЕ (НЕТ ПИТАНИЯ СОНАРА)</alias></message>
+  <message id="Sonar.NoTransducer"><alias>ОЖИДАНИЕ (НЕТ СВЯЗИ С ДАТЧИКОМ СОНАРА)</alias></message>
+  <message id="Control.VesselMissing"><alias>НЕ ОПРЕДЕЛЕНА УПРАВЛЯЕМАЯ ПОДЛОДКА</alias></message>
+  <message id="IceProtocols" />
+  <message id="IceAvoidObstacles" />
+  <message id="IceClearRoute" />
+  <message id="IceProactiveClearance" />
+  <message id="IceProtocolsUnavailable" />
+  <message id="Navigation.Correction">
+    <alias>КОРРЕКТИРОВКА</alias>
+  </message>
+  <message id="Navigation.PredictedIceCrossing">
+    <alias>ПРОГНОЗ ПЕРЕСЕЧЕНИЯ СО ЛЬДОМ</alias>
+  </message>
+  <message id="Navigation.CheckingRouteSafety">
+    <alias>ПРОВЕРКА БЕЗОПАСНОСТИ МАРШРУТА</alias>
+  </message>
+  <message id="Navigation.CheckingIcePassage">
+    <alias>ПРОВЕРКА ПРОХОДА ЛЬДА</alias>
+  </message>
+  <message id="Navigation.PassageUnverified">
+    <alias>ПРОХОД НЕ ПОДТВЕРЖДЁН</alias>
+  </message>
+  <message id="Navigation.RouteBudgetExceeded">
+    <alias>ПРЕДЕЛ РАСЧЁТА МАРШРУТА</alias>
+  </message>
+  <message id="ModSettings.RequireSonar" />
+  <message id="ModSettings.SonarDescription" />
+  <message id="ModSettings.ImmersiveCalibration" />
+  <message id="ModSettings.CalibrationDescription" />
+  <message id="ModSettings.SyncPending" />
+  <message id="ModSettings.ReadOnly" />
+  <message id="ModSettings.ChangeFailed" />
+  <message id="ModSettings.Close" />
+  <message id="ModSettings.Maintenance" />
+  <message id="ModSettings.DeleteJournals" />
+  <message id="ModSettings.DeleteJournals.Confirm" />
+  <message id="ModSettings.DeleteJournals.Done" />
+  <message id="ModSettings.RestoreDefaults" />
+  <message id="ModSettings.RestoreDefaults.Confirm" />
+  <message id="ModSettings.RestoreDefaults.Done" />
+  <message id="ModSettings.DeleteCalibrations" />
+  <message id="ModSettings.DeleteCalibrations.Confirm" />
+  <message id="ModSettings.DeleteCalibrations.Done" />
+  <message id="ModSettings.MaintenanceFailed" />
+  <message id="ModSettings.Color" />
+  <message id="ModSettings.ApplyColor" />
+  <message id="ModSettings.ResetColor" />
+  <message id="Report.Open" />
+  <message id="Report.Hint" />
+  <message id="Report.Local" />
+  <message id="Report.Description" />
+  <message id="Report.Nickname" />
+  <message id="Report.TitleName" />
+  <message id="Report.LastIssue" />
+  <message id="Report.Preview" />
+  <message id="Report.MissingHelm" />
+  <message id="Report.LastHelm" />
+  <message id="Report.OnlyHelm" />
+  <message id="Report.AutoHelm" />
+  <message id="Report.Vessel" />
+  <message id="Report.Previous" />
+  <message id="Report.Current" />
+  <message id="Report.SavedIncident" />
+  <message id="Report.MemoryOnly" />
+  <message id="Report.NeedsDescription" />
+  <message id="Report.ChooseIncident" />
+  <message id="Report.Back" />
+  <message id="Report.Copy" />
+  <message id="Report.Save" />
+  <message id="Report.Copied" />
+  <message id="Report.Saved" />
+  <message id="Report.SaveFailed" />
+  <message id="Report.CopyFailed" />
+  <message id="Report.Unavailable" />
+  <message id="Report.Share" />
+  <message id="Report.Send" />
+  <message id="Report.Confirm" />
+  <message id="Report.Sending" />
+  <message id="Report.Created" />
+  <message id="Report.Unconfirmed" />
+  <message id="Report.Busy" />
+  <message id="Report.TooLarge" />
+  <message id="ControlAnalysis" />
+  <message id="ControlAnalysisDetails" />
+  <message id="AnalysisSeeDetails" />
+  <message id="AnalysisCompatibilityAbsent" />
+  <message id="AnalysisRequired" />
+  <message id="AnalysisNotRequired" />
+  <message id="AnalysisMenu" />
+  <message id="AnalysisState" />
+  <message id="AnalysisNotRun" />
+  <message id="AnalysisRecheckNeeded">
+    <alias>ТРЕБУЕТСЯ ПОВТОРНЫЙ АНАЛИЗ</alias>
+  </message>
+  <message id="AnalysisDone" />
+  <message id="AnalysisCompatibility" />
+  <message id="AnalysisLimited" />
+  <message id="AnalysisRecognized" />
+  <message id="AnalysisDrive" />
+  <message id="AnalysisBallast" />
+  <message id="AnalysisFound" />
+  <message id="AnalysisNotFound" />
+  <message id="AnalysisResponse">
+    <alias>ПРОВЕРКА ОТКЛИКА</alias>
+  </message>
+  <message id="AnalysisConfirmed" />
+  <message id="AnalysisAdvance" />
+  <message id="AnalysisBrake" />
+  <message id="AnalysisAscend" />
+  <message id="AnalysisDescend" />
+  <message id="AnalysisReason" />
+  <message id="AnalysisDetail" />
+  <message id="AnalysisNoResponse">
+    <alias>ОТКЛИК УПРАВЛЕНИЯ НЕ ПОДТВЕРЖДЁН</alias>
+  </message>
+  <message id="AnalysisRequireClearWater"><alias>ДЛЯ ПРОВЕРКИ НУЖЕН СВОБОДНЫЙ УЧАСТОК</alias></message>
+  <message id="AnalysisInterrupted" />
+  <message id="AnalysisRun" />
+  <message id="AnalysisRepeat" />
+  <message id="AnalysisVerify" />
+  <message id="AnalysisRetryResponse" />
+  <message id="AnalysisTrialNoPower"><alias>НЕТ ПИТАНИЯ НА НАВИГАЦИОННОМ ТЕРМИНАЛЕ</alias></message>
+  <message id="AnalysisTrialHoldRequired" />
+  <message id="AnalysisTrialDocked"><alias>ОТСТЫКУЙТЕСЬ ПЕРЕД ПРОВЕРКОЙ</alias></message>
+  <message id="AnalysisCancel" />
+  <message id="AnalysisSync" />
+  <message id="AnalysisInProgress" />
+  <message id="AnalysisCancelled" />
+  <message id="AnalysisPath" />
+  <message id="AnalysisRelay" />
+  <message id="AnalysisRadio" />
+  <message id="AnalysisBoxInput" />
+  <message id="AnalysisConflict" />
+  <message id="AnalysisEndpoint" />
+  <message id="AnalysisPumpSpeed" />
+  <message id="AnalysisVesselChanged" />
+  <message id="AnalysisDockingChanged" />
+  <message id="AnalysisWiringChanged" />
+  <message id="AnalysisActuatorUnresponsive" />
+  <message id="AnalysisActuatorNoPower" />
+  <message id="AnalysisCoupledControls" />
+  <message id="AnalysisMixedPumpControl" />
+  <message id="AnalysisSignalMissing"><alias>НА ВХОДЕ МЕХАНИЗМА НЕТ ОЖИДАЕМОГО СИГНАЛА</alias></message>
+  <message id="AnalysisSecondaryBallast"><alias>БАЛЛАСТ ЧЕРЕЗ ВТОРОЙ ПУЛЬТ. ОТКЛИК НЕ ПОДТВЕРЖДЁН</alias></message>
+  <message id="AnalysisCalibrated" />
+  <message id="AnalysisCalibrationChanged" />
+  <message id="AnalysisDriveDirectionChanged"><alias>ИЗМЕНИЛОСЬ НАПРАВЛЕНИЕ ТЯГИ</alias></message>
+  <message id="AnalysisCalibrationUnverified" />
+  <message id="AnalysisCalibrationUnstable" />
+  <message id="AnalysisLiftConflict" />
+  <message id="AnalysisLiftNeutral" />
+  <message id="AnalysisDriveMisaligned" />
+  <message id="AnalysisExtendedResponseCheck" />
+  <message id="AnalysisTrialNoTravel" />
+  <message id="AnalysisStoppingBetweenPhases" />
+  <message id="AnalysisStopFailed" />
+  <message id="AnalysisTrialControlLost"><alias>ОПЕРАТОР ПОТЕРЯЛ УПРАВЛЕНИЕ ТЕРМИНАЛОМ</alias></message>
+  <message id="AnalysisTrialMotionLimit" />
+  <message id="AnalysisTrialAreaChanged" />
+  <message id="AnalysisReserveActive" />
+  <message id="AnalysisControlReserve" />
+  <message id="AnalysisCalibrationSaved" />
+  <message id="AnalysisNoCampaignProfile" />
+  <message id="AnalysisProfileAmbiguous" />
+  <message id="AnalysisProfileWriteFailed" />
+  <message id="AnalysisCheckingStoredCalibration"><alias>ПРОВЕРКА СОХРАНЁННОЙ КАЛИБРОВКИ</alias></message>
+  <message id="Back" />
+  <message id="ToHome" />
+  <message id="DockingMode" />
+  <message id="SpeedMode" />
+  <message id="PanelColor" />
+  <message id="ErrorColor" />
+  <message id="WarningColor" />
+  <message id="CompatibilityYes" />
+  <message id="CompatibilityNo" />
+  <message id="AnalysisCalibrationApplied" />
+  <message id="Journal" />
+  <message id="JournalVoyage" />
+  <message id="JournalEmpty" />
+  <message id="JournalStoragePending" />
+  <message id="Silent.LowerNoise">
+    <alias>СНИЖЕНИЕ СЛЫШИМОСТИ</alias>
+  </message>
+  <message id="Silent.Wait">
+    <alias>ОЖИДАНИЕ ТИХОГО ПРОХОДА</alias>
+  </message>
+  <message id="JournalStart" />
+  <message id="JournalInProgress" />
+  <message id="JournalCompleted" />
+  <message id="JournalInterrupted" />
+  <message id="JournalStarted" />
+  <message id="JournalDestination" />
+  <message id="JournalDocked" />
+  <message id="JournalCalibrationLost" />
+  <message id="BoardJournalTitle" />
+  <message id="BoardJournal" />
+  <message id="AnalysisCancelRun" />
+</localization>

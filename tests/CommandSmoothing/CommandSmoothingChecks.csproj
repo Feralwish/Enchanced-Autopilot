@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
+ <ItemGroup>
+  <Compile Include="../../src/Shared/Core/HelmRecovery.cs" />
+  <Compile Include="../../src/Shared/Core/HelmHandoff.cs" />
+  <Compile Include="../../src/Shared/Core/FlightRecorder.cs" />
+  <Compile Include="../../src/Shared/Core/NavigationDirector.cs" />
+  <Compile Include="../../src/Shared/Maneuvering/Emergency/DescentMonitor.cs" />
+  <Compile Include="../../src/Shared/Vessel/PropulsionState.cs" />
+  <Compile Include="../../src/Shared/Motion/CommandSmoother.cs" Link="CommandSmoother.cs" />
+  <Compile Include="../../src/Shared/Maneuvering/Avoidance/PlannerFlow.cs" />
+  <Compile Include="../../src/Shared/Routing/Local/RouteLookahead.cs" />
+  <Compile Include="../../src/Shared/Routing/Local/RouteFollower.cs" />
+  <Compile Include="../../src/Shared/Routing/Local/RouteComfort.cs" />
+  <Compile Include="../../src/Shared/Routing/Global/RouteMetric.cs" />
+  <Compile Include="../../src/Shared/Interface/OperatorCallState.cs" Link="OperatorCallState.cs" />
+  <Compile Include="../../src/Shared/Motion/PhysicsModel.cs" Link="PhysicsModel.cs" />
+  <Compile Include="../../src/Shared/Environment/GeometrySweep.cs" Link="GeometrySweep.cs" />
+  <Compile Include="../../src/Shared/Environment/CreatureThreat.cs" Link="CreatureThreat.cs" />
+ </ItemGroup>
+<ItemGroup><Compile Include="../../src/Shared/Environment/GeometryIndex.cs" Link="GeometryIndex.cs" /></ItemGroup><ItemGroup><Compile Include="../../src/Shared/Core/HelmOwnership.cs" /></ItemGroup>
+</Project>

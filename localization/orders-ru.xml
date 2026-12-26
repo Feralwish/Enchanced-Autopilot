@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<infotexts language="Russian" nowhitespace="false">
+  <override>
+    <orderoptions.steer>Сохранять позицию, Следование к району выполнения задания, Безостановочный переход</orderoptions.steer>
+    <orderdialog.steer.navigateback>[name], прокладывай курс к району выполнения задания!</orderdialog.steer.navigateback>
+    <orderdialogself.steer.navigateback>Прокладываю курс к району выполнения задания!</orderdialogself.steer.navigateback>
+    <orderdialog.steer.navigatetodestination>[name], начинай безостановочный переход!</orderdialog.steer.navigatetodestination>
+    <orderdialogself.steer.navigatetodestination>Начинаю безостановочный переход!</orderdialogself.steer.navigatetodestination>
+  </override>
+</infotexts>

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/Shared/Operations/Missions/OperatorOptions.cs" Link="OperatorOptions.cs" />
+    <Compile Include="../../src/Shared/Docking/AutoDockingClock.cs" />
+    <Compile Include="../../src/Shared/Operations/Missions/OperatorControl.cs" Link="OperatorControl.cs" />
+    <Compile Include="../../src/Shared/Network/OperatorPending.cs" Link="OperatorPending.cs" />
+    <Compile Include="../../src/Client/TerminalScreen.cs" Link="TerminalScreen.cs" />
+    <Compile Include="../../src/Client/TerminalText.cs" Link="TerminalText.cs" />
+  </ItemGroup>
+  <ItemGroup><EmbeddedResource Include="../../localization/*.xml" LogicalName="EnhancedAutopilot.Localization.%(Filename)%(Extension)" /></ItemGroup>
+  <ItemGroup><Compile Include="../../src/Shared/Interface/TerminalCatalog.cs" /><Compile Include="../../src/Shared/Interface/TerminalMessage.cs" /></ItemGroup>
+  <ItemGroup><Compile Include="../../src/Shared/Interface/TerminalCatalogFiles.cs" /></ItemGroup>
+</Project>

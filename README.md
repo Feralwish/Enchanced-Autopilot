@@ -1,6 +1,8 @@
 # Enhanced Autopilot
 
-**[Download 3.0.0 · Скачать · 下载](./EnhancedAutopilot-3.0.0.zip?raw=1)** · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3821418215) · [License](./LICENSE)
+**[Download 3.0.0 · Скачать · 下载](https://github.com/Feralwish/Enchanced-Autopilot/blob/316124cf787909fdadac29dc918505ca23ba0493/EnhancedAutopilot-3.0.0.zip?raw=1)** · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3821418215)
+
+[Changelog](CHANGELOG.md) · [Build from source](docs/BUILD.md) · [API v1 (RU)](docs/API.ru.md) · [License](LICENSE)
 
 Barotrauma 1.15.41.0
 
@@ -33,6 +35,12 @@ Enhanced Autopilot 可以规划航线、避开障碍物并辅助对接。
 3. 只启用一个版本的 Enhanced Autopilot。如果游戏提示需要授权，请允许运行插件。
 
 多人游戏时，服务器和所有玩家都应使用同一版本的模组。
+
+## Developers
+
+The plugin entry point and extension API are in [src/Plugin](src/Plugin). The [shared modules](src/Shared) implement navigation, docking, obstacle clearance and vessel control. The [client](src/Client) contains the terminal and local diagnostics.
+
+For fixes, include a short description of the problem, steps to reproduce it and a test when possible. Keep player diagnostics and game files out of pull requests. The [license](LICENSE) permits personal builds and contributions.
 
 **SHA-256** · `EnhancedAutopilot-3.0.0.zip`
 

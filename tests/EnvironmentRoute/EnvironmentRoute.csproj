@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="SafetyChecks.cs" />
+    <Compile Include="CaveChecks.cs" />
+    <Compile Include="../../src/Shared/Environment/CaveBounds.cs" Link="CaveBounds.cs" />
+    <Compile Include="../../src/Shared/Environment/EnvironmentRoute.cs" Link="EnvironmentRoute.cs" />
+    <Compile Include="../../src/Shared/Environment/EnvironmentSafety.cs" Link="EnvironmentSafety.cs" />
+    <Compile Include="../../src/Shared/Motion/PhysicsModel.cs" Link="PhysicsModel.cs" />
+    <Compile Include="../../src/Shared/Environment/GeometryIndex.cs" Link="GeometryIndex.cs" />
+    <Compile Include="../../src/Shared/Environment/GeometrySweep.cs" Link="GeometrySweep.cs" />
+    <Compile Include="../../src/Shared/Routing/Global/GlobalRouteSearch.cs" Link="GlobalRouteSearch.cs" />
+    <Compile Include="../../src/Shared/Maneuvering/Avoidance/SilentRoutePolicy.cs" Link="SilentRoutePolicy.cs" />
+    <Compile Include="../../src/Shared/Routing/Local/RouteFollower.cs" Link="RouteFollower.cs" />
+    <Compile Include="../../src/Shared/Motion/PositionKeeper.cs" Link="PositionKeeper.cs" />
+    <Compile Include="../../src/Shared/Environment/CreatureThreat.cs" Link="CreatureThreat.cs" />
+  </ItemGroup>
+  <ItemGroup><Compile Include="../../src/Shared/Routing/Global/RouteMetric.cs" /></ItemGroup>
+</Project>

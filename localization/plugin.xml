@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<localization>
+  <message id="Control.TerminalBroken">
+    <alias>ТРЕБУЕТСЯ РЕМОНТ ТЕРМИНАЛА</alias>
+    <ru>ТРЕБУЕТСЯ РЕМОНТ ТЕРМИНАЛА</ru>
+    <en>TERMINAL NEEDS REPAIR</en>
+    <zh>导航终端需要维修</zh>
+  </message>
+</localization>

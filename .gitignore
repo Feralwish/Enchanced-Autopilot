@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+.vs/
+.idea/
+.vscode/
+.work/
+*.user
+*.suo
+*.dll
+*.pdb
+*.log
+*.zip
+.env*

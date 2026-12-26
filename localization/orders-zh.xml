@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<infotexts language="Simplified Chinese" nowhitespace="true">
+  <override>
+    <orderoptions.steer>保持位置, 前往任务执行区域, 不间断航行</orderoptions.steer>
+    <orderdialog.steer.navigateback>[name]，前往任务执行区域！</orderdialog.steer.navigateback>
+    <orderdialogself.steer.navigateback>正在前往任务执行区域！</orderdialogself.steer.navigateback>
+    <orderdialog.steer.navigatetodestination>[name]，开始不间断航行！</orderdialog.steer.navigatetodestination>
+    <orderdialogself.steer.navigatetodestination>开始不间断航行！</orderdialogself.steer.navigatetodestination>
+  </override>
+</infotexts>

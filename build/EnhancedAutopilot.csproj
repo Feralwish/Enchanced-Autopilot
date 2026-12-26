@@ -1,0 +1,52 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Side Condition="'$(Side)' == ''">Client</Side>
+    <DefineConstants Condition="'$(Side)' == 'Client'">CLIENT</DefineConstants>
+    <DefineConstants Condition="'$(Side)' == 'Server'">SERVER</DefineConstants>
+    <DefineConstants>$(DefineConstants);NATIVE</DefineConstants>
+    <DefineConstants>$(DefineConstants);RELEASE_PACKAGE</DefineConstants>
+    <ReleaseVersion>3.0.0</ReleaseVersion>
+    <Version>$(ReleaseVersion)</Version>
+    <GameVersion>1.15.41.0</GameVersion>
+    <ServerApiVersion Condition="'$(ServerApiVersion)' == ''">$(GameVersion)</ServerApiVersion>
+    <Company>Feralwish</Company>
+    <AssemblyName>EnhancedAutopilot.$(Side)</AssemblyName>
+    <EAReportEndpoint Condition="'$(Side)' == 'Client' and '$(EAReportEndpoint)' == ''">https://ea-report.feralwish-mods.workers.dev/reports</EAReportEndpoint>
+    <OutputPath>../bin/$(Side)/Windows/</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <IntermediateOutputPath>obj/$(Configuration)/$(Side)/</IntermediateOutputPath>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+  <Target Name="ValidateBuild" BeforeTargets="PrepareForBuild">
+    <Error Condition="'$(Side)' != 'Client' and '$(Side)' != 'Server'" Text="Side must be Client or Server" />
+    <Error Condition="!Exists('obj/refs-$(Side)/BarotraumaCore.dll')" Text="Generate game metadata with build/build.ps1 first." />
+  </Target>
+  <ItemGroup>
+    <AssemblyMetadata Include="GameVersion" Value="$(GameVersion)" />
+    <AssemblyMetadata Include="ServerApiVersion" Value="$(ServerApiVersion)" Condition="'$(Side)' == 'Server'" />
+    <AssemblyMetadata Include="EAReportEndpoint" Value="$(EAReportEndpoint)" Condition="'$(Side)' == 'Client' and '$(EAReportEndpoint)' != ''" />
+    <Compile Include="../src/Plugin/**/*.cs;../src/CompilePls.cs;../src/SteeringPatches.cs" />
+    <Compile Include="../src/Shared/**/*.cs" />
+    <Compile Include="../src/Client/*.cs" Condition="'$(Side)' == 'Client'" />
+    <Compile Remove="../src/Plugin/Client/**/*.cs" Condition="'$(Side)' == 'Server'" />
+    <Compile Include="../src/Server/**/*.cs" Condition="'$(Side)' == 'Server'" />
+    <EmbeddedResource Include="obj/native-text/catalog.xml;obj/native-text/ru.xml;obj/native-text/en.xml;obj/native-text/zh.xml;../localization/orders-*.xml" LogicalName="EnhancedAutopilot.Localization.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../assets/ui/window-controls.png" LogicalName="EnhancedAutopilot.WindowControls.png" Condition="'$(Side)' == 'Client'" />
+    <Reference Include="Barotrauma" HintPath="obj/refs-$(Side)/Barotrauma.dll" Condition="'$(Side)' == 'Client'" Private="false" />
+    <Reference Include="DedicatedServer" HintPath="obj/refs-$(Side)/DedicatedServer.dll" Condition="'$(Side)' == 'Server'" Private="false" />
+    <Reference Include="BarotraumaCore" HintPath="obj/refs-$(Side)/BarotraumaCore.dll" Private="false" />
+    <Reference Include="System.Collections.Immutable;System.Reflection.Metadata;0Harmony;MonoMod.Utils;XNATypes;Farseer.NetStandard">
+      <HintPath>$(GameDir)/%(Identity).dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="MonoGame.Framework.Windows.NetStandard" HintPath="$(GameDir)/MonoGame.Framework.Windows.NetStandard.dll" Condition="'$(Side)' == 'Client'" Private="false" />
+  </ItemGroup>
+</Project>

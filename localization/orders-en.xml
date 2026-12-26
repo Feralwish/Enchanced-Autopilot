@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<infotexts language="English" nowhitespace="false">
+  <override>
+    <orderoptions.steer>Maintain position, Proceed to mission area, Nonstop transit</orderoptions.steer>
+    <orderdialog.steer.navigateback>[name], proceed to the mission area!</orderdialog.steer.navigateback>
+    <orderdialogself.steer.navigateback>Proceeding to the mission area!</orderdialogself.steer.navigateback>
+    <orderdialog.steer.navigatetodestination>[name], begin nonstop transit!</orderdialog.steer.navigatetodestination>
+    <orderdialogself.steer.navigatetodestination>Beginning nonstop transit!</orderdialogself.steer.navigatetodestination>
+  </override>
+</infotexts>
