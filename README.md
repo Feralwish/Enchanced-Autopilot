@@ -2,7 +2,7 @@
 
 **[Download 3.0.0 · Скачать · 下载](./EnhancedAutopilot-3.0.0.zip?raw=1)** · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3821418215) · [License](./LICENSE)
 
-Barotrauma 1.15.41.0 · Windows client · Windows / Linux server · No LuaCs required
+Barotrauma 1.15.41.0
 
 ## Русский
 
